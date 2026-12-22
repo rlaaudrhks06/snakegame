@@ -7,7 +7,7 @@
 ## 실행
 
 ```bash
-javac -encoding UTF-8 -d out *.java
+javac -encoding UTF-8 -d out src/snakegame/*.java
 java -cp out snakegame.Manager
 ```
 
@@ -23,6 +23,8 @@ java -cp out snakegame.Manager
 | `r` | 오른쪽 |
 
 ## 구조
+
+`src/snakegame/`에 있다.
 
 | 파일 | 역할 |
 |---|---|

@@ -1,4 +1,4 @@
-packagepackage snakegame;
+package snakegame;
 
 public class AppleElement extends BoardComponent {
 	 
